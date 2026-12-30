@@ -1,0 +1,38 @@
+.match-card {
+  background-color: #1b1919;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #2e2b2b;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.match-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+  border-color: #10b981;
+}
+
+.match-card h3{
+    margin: 0 0 4px 0;
+    font-size: 1.05;
+    color: #ffffff;
+}
+
+.match-card p{
+    margin: 0;
+    font-size: 0.9rem;
+    color: #9ca3af;
+}
+.match-card p:last-child{
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #2a2727;
+    font-weight: 600;
+    color: #f59e0b;
+}
